@@ -18,7 +18,10 @@
     "reanimated",
     "sheet"
   ],
-  "repository": "https://github.com/gorhom/react-native-bottom-sheet",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unify-apps/react-native-bottom-sheet.git"
+  },
   "author": "Mo Gorhom (https://gorhom.dev)",
   "license": "MIT",
   "bugs": {
